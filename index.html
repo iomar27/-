@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>تمبلتاتي</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {font-family: Arial, sans-serif; background:#fff; color:#222; margin:0; padding:20px;}
+h1 {text-align:center;}
+input {width:100%; padding:12px; font-size:16px; margin:20px 0; border:1px solid #ccc; border-radius:6px;}
+.template {border:1px solid #eee; padding:15px; border-radius:6px; margin-bottom:15px; position:relative;}
+.title {font-weight:bold; margin-bottom:5px;}
+.category {font-size:13px; color:#777; margin-bottom:10px;}
+.content {white-space:pre-wrap; font-size:15px;}
+.buttons {margin-top:10px; font-size:13px;}
+button {padding:6px 12px; font-size:13px; border:none; border-radius:4px; cursor:pointer; background:#000; color:#fff; margin-right:5px;}
+a.link-btn {text-decoration:none; background:#555; color:#fff; padding:6px 12px; border-radius:4px;}
+</style>
+</head>
+<body>
+
+<h1>📋 تمبلتاتي</h1>
+<input type="text" id="search" placeholder="ابحث عن تمبلت أو تصنيف..." onkeyup="searchTemplates()">
+
+<div id="templates">
+
+<div class="template" id="ar_welcome1">
+  <div class="title">وعليكم السلام تسعدني</div>
+  <div class="category">ترحيب</div>
+  <div class="content">وعليكم السلام ورحمة الله وبركاته حياك الله 🤝 في جوّي من stc،، تسعدني خدمتك
+ممكن تشرفنا بأسمك طال عمرك ؟</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#ar_welcome1">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="ar_welcome2">
+  <div class="title">وعليكم السلام</div>
+  <div class="category">ترحيب</div>
+  <div class="content">وعليكم السلام ورحمة الله وبركاته حياك الله 🤝 في جوّي من stc،، كيف أقدر أساعدك؟
+وأيضا ممكن تشرفنا بأسمك</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#ar_welcome2">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="en_hi1">
+  <div class="title">hi</div>
+  <div class="category">ترحيب ENG</div>
+  <div class="content">Hi 🤝, welcome to Jawwy from stc, how may I assist you?
+Dear could you please provide us with your name ?</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#en_hi1">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="en_hi2">
+  <div class="title">hi 2</div>
+  <div class="category">ترحيب ENG</div>
+  <div class="content">Hi 🤝, welcome to Jawwy from stc , Glad to help you
+Dear could you please provide us with your name ?</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#en_hi2">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="screenshot">
+  <div class="title">screenshot</div>
+  <div class="category">طلب صورة</div>
+  <div class="content">can you provide me with a screenshot of  the SMS deduct message sir ?</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#screenshot">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="problem_steps">
+  <div class="title">إتباع خطوات حل المشكلة</div>
+  <div class="category">إرشادات</div>
+  <div class="content">يا الغالي حاب أوضحلك في جوّي حنا نتبع خطوات لحل المشكلة ، في كل خطوة قد تكون هي الحل للإشكالية لذلك نحتاج تعاونك معنا وصبرك و بإذن الله ما يصير خاطرك إلا طيب🧡🙏</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#problem_steps">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="coverage_test">
+  <div class="title">اختبار تغطيه</div>
+  <div class="category">تغطية</div>
+  <div class="content">ممكن الله يعافيك تتأكد من تغطية الشبكة في المنطقة اللي انت فيها من خلال الرابط التالي:http://www.stc.com.sa/wps/wcm/connect/arabic/helpAndSupport/storelocator
+
+الخطوات سهلة كالتالي:
+- إفتح خريطة stc للتغطية.
+- كبّر شاشة الخريطة للموقع اللي تبي تتأكد من تغطيته.
+- انقر أو اضغط لإسقاط دبوس على موقعك في الخريطة.
+- راح يظهر لك معلومات التغطية.
+- وبعدها زودنا بصورة منها لو تكرمت</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#coverage_test">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="data_usage">
+  <div class="title">استهلاك</div>
+  <div class="category">استفسار</div>
+  <div class="content">ياغالي اللي ظاهر من النظام انه لا يوجد استهلاك عالى او غير طبيعي للانترنت بامكانك التاكد من خلال الجهاز
+لمعلوميه:- إذا تم مشاهدة وتحميل مقاطع فيديو بجوده عاليه او تحديث تطبيقات أو تحديث النظام للجوال أو قوقل ماب أو مشاهدة بثوث وما إلى ذلك خارج تطبيقات السوشال راح يتم الاستهلاك من الجيجا وبشكل كبير.
+أيضاً الـ 5G يستهلك بشكل أكبر من الـ4G
+طريقة احتساب البيانات المحلية يكون بالـ 1 ميجابايت.</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#data_usage">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="sim_diff">
+  <div class="title">الفرق بين الشريحة العادية والمدمجة</div>
+  <div class="category">استفسار</div>
+  <div class="content">- الشريحة العادية، هي شريحة عادية فعلية وتجيك بالحجم الأصلي أو مايكرو أو نانو وتركبها بجهازك.
+- الشريحة المدمجة، هي شريحة مدمجة عبارة عن باركود داخل جهازك حيث يتم تحديث المعلومات بها لاسلكياً دون الحاجة إلى وجود شريحة فعلية.</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#sim_diff">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="replacement_sim">
+  <div class="title">بديله بدون تسجل دخول</div>
+  <div class="category">إرشادات</div>
+  <div class="content">بإمكانك الحصول على شريحة بديلة من خلال تطبيق جوّي 2.0 عبر الخطوات التالية:
+افتح التطبيق وتأكد من تسجيل الخروج، ثم اضغط على -الحصول على شريحة جديدة-.
+في أسفل الصفحة ستظهر لك الخيارات التالية:
+1- من قسم الشرائح >  استبدال الشريحة (للحصول على شريحة بلاستيكية)
+2- من قسم الشرائح المدمجة >استبدال الشريحة المدمجة (للحصول على شريحة E-sim)
+و سعر الشريحة البديلة العادية/المدمجة هو 28.75 ريال شامل الضريبة، و أيضاً تحتاج توثّق الشريحة البديلة الجديدة في نفس هويتك/إقامتك.
+ملاحظة: لا يمكن استخدام نفس الرقم كرقم للتواصل عند طلب شريحة بديلة مدمجة.</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#replacement_sim">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="ignore_transfer">
+  <div class="title">تجاهل النقل</div>
+  <div class="category">إشعارات</div>
+  <div class="content">بخصوص الرساله لنقل رقمك الله يعافيك ، نود ابلاغ عملائنا الكرام بتجاهل الرساله السابقه نظرا لتأجيل عملية الانتقال ، سنعلن لكم عن الموعد الجديد في أقرب وقت ممكن</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#ignore_transfer">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="verify">
+  <div class="title">تحقق</div>
+  <div class="category">تحقق</div>
+  <div class="content">ياليت تزودني بآخر أربع أرقام من الهويه/الاقامه بالإضافة إلى الإسم</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#verify">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="verify_eng">
+  <div class="title">تحقق eng</div>
+  <div class="category">تحقق ENG</div>
+  <div class="content">Could you please provide us with the last 4 digits of your Iqama/ID/border number , and your Name</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#verify_eng">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="explain">
+  <div class="title">توضح لي</div>
+  <div class="category">توضيح</div>
+  <div class="content">الله يعافيك يا غالي توضح لي الأشكاليه الي تواجهك اكثر عشان اخدمك بشكل أفضل</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#explain">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="explain_eng">
+  <div class="title">توضح لي eng</div>
+  <div class="category">توضيح ENG</div>
+  <div class="content">dear. Could you please explain the issue you're facing in more detail so I can assist you better?</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#explain_eng">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="welcome_ar1">
+  <div class="title">حياك</div>
+  <div class="category">ترحيب</div>
+  <div class="content">حياك الله 🤝في جوّي من stc، ، كيف أقدر أساعدك؟
+و أيضا ممكن تشرفنا بأسمك ؟</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#welcome_ar1">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="welcome_ar2">
+  <div class="title">حياك تسعدني</div>
+  <div class="category">ترحيب</div>
+  <div class="content">حياك الله 🤝في جوّي من stc، ، تسعدني خدمتك
+ممكن تشرفنا بأسمك طال عمرك ؟</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#welcome_ar2">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="deduction_eng">
+  <div class="title">رسالة خصم ENG</div>
+  <div class="category">طلب صورة ENG</div>
+  <div class="content">Please provide a screenshot of the bank deduction SMS showing the bank name, transaction details, date, and time.</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#deduction_eng">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="request_number_eng">
+  <div class="title">زودني eng</div>
+  <div class="category">طلب رقم ENG</div>
+  <div class="content">We apologize. can you, Dear provide me with the number</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#request_number_eng">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="request_number_ar">
+  <div class="title">زودني بالرقم</div>
+  <div class="category">طلب رقم</div>
+  <div class="content">نعتذر منك يا غالي ولا عليك أمر تزودني بالرقم الي عليه الاشكاليه</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#request_number_ar">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="screenshot_bank">
+  <div class="title">صورة شاشة لعملية الخصم البنكية</div>
+  <div class="category">طلب صورة</div>
+  <div class="content">ممكن ولا عليك امر تزودني بصوره شاشه كامله من الرسالة النصيه لخصم المبلغ موضح فيها مصدر الي تم الخصم منه الي هو (اسم البنك / المحفظة)</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#screenshot_bank">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="contact_request_eng">
+  <div class="title">طلب رقم تواصل *EN*</div>
+  <div class="category">طلب رقم ENG</div>
+  <div class="content">Your issue will be escalated to the relevant team so kindly provide me with a contact number just in case the relevant team needed to contact you.</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#contact_request_eng">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="contact_request_ar">
+  <div class="title">طلب رقم تواصل *AR*</div>
+  <div class="category">طلب رقم</div>
+  <div class="content">سيتم رفع إشكاليتك للفريق المختص يا ليت تزودنا برقم جوال تواصل في حال احتاج الفريق المختص التواصل معك.</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#contact_request_ar">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="failed_charge">
+  <div class="title">عملية شحن فاشله</div>
+  <div class="category">إشعارات</div>
+  <div class="content">بخصوص عملية الشحن يا غالي بعد التأكد من النظام يتضح لي ان العمليه فشلت ولم تصل الى جوي ياليت تتواصل مع البنك اذا ماعليك أمر</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#failed_charge">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="screenshot_ar">
+  <div class="title">لقطة شاشة *AR*</div>
+  <div class="category">طلب صورة</div>
+  <div class="content">ممكن تزودني بصورة شاشه للمشكلة الي واجهتك او الخطاء في حال ظهر لك</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#screenshot_ar">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="screenshot_eng">
+  <div class="title">لقطة شاشه eng</div>
+  <div class="category">طلب صورة ENG</div>
+  <div class="content">I would like you to provide me with a screenshot of the error or problem</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#screenshot_eng">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="urgent">
+  <div class="title">مستعجل</div>
+  <div class="category">إرشادات</div>
+  <div class="content">في حال يا غالي كنت مستعجل على النقل بإمكانك تغير باقتك الى stc. ثم العوده لنا وراح ينتقل رقمك من جوي 1.0 الى جوي 2.0
+ولا تشيل هم راح يتم تعويضك بالتالي : الباقه السابقه على جوي 1.0 في حال كان عندك باقه
+وقيمة تغير باقتك الى stc. بحد اقصى 35 ريال مسبق الدفع ( اقل باقه في stc.)
+او في حال كنت مفوتر كحد أقصى 80 ريال</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#urgent">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="transfer_1to2_eng">
+  <div class="title">نقل 1 الى 2 eng</div>
+  <div class="category">نقل ENG</div>
+  <div class="content">Regarding transferring your number, dear customer, from Jawwy 1.0 to Jawwy 2.0: don’t worry, our team is working on moving all numbers to the new version 2.0. The transfer process happens automatically</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#transfer_1to2_eng">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="transfer_1to2_ar">
+  <div class="title">نقل الرقم من جوي 1.0 الى جوي 2.0</div>
+  <div class="category">نقل</div>
+  <div class="content">بخصوص نقل رقمك يا غالي من جوي 1.0 الى جوي 2.0 : لا تشيل هم يا غالي فريقنا يعمل على نقل جميع الارقام الى الاصدار الجديد 2.0 و عملية النقل تتم بشكل تلقائي وتدريجي</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#transfer_1to2_ar">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="transfer_ownership_ar">
+  <div class="title">نقل الملكيه 2.0</div>
+  <div class="category">نقل الملكية</div>
+  <div class="content">لنقل ملكية رقمك ياليت تتبع الخطوات التالية:
+1-سجل دخول في تطبيق جوي 2.0 ومن ثم انقر على رقمك الموجود في اعلى الصفحة.
+2- انقر على إدارة الحساب.
+3- اختر المزيد من الخيارات.
+4- ومن ثم اختر نقل الملكية.
+ملاحظة: يجب ان يتوفر لدى المالك الجديد رقم اخر مسجل على نفس هويته ليتمكن من تنفيذ العملية.
+وفي حال لايوجد رقم تواصل الله يعافيك على هوية المالك الجديد  :
+بخصوص عملية نقل ملكية الرقم، يحتاج المالك الحالي والمالك الجديد أنهم يزورو أقرب فرع🏪 مع احضار رقم الهويه لكل المالكين الحالي والجديد وسيتم خدمته عن طريق الزملاء في الفرع.
+وفروعنا هي فروع stc.</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#transfer_ownership_ar">نسخ الرابط</a>
+  </div>
+</div>
+
+<div class="template" id="transfer_ownership_eng">
+  <div class="title">نقل ملكيه 2.0 ENG</div>
+  <div class="category">نقل الملكية ENG</div>
+  <div class="content">To transfer the ownership of your number, please follow the steps below:
+Log in to the Jawwy 2.0 app, then click on your number at the top of the page.
+Click on Account Management.
+Select More Options.
+Then choose Transfer Ownership.
+Note: The new owner must have another number registered under the same ID to complete the process.
+If there is no contact number under the new owner’s ID, then:
+For the ownership transfer process, both the current owner and the new owner need to visit the nearest branch 🏪 and bring the ID numbers of both the current and new owners. Our colleagues at the branch will assist you.
+Our branches are stc branches.</div>
+  <div class="buttons">
+    <button onclick="copyText(this)">نسخ التمبلت</button>
+    🔗 <a class="link-btn" href="#transfer_ownership_eng">نسخ الرابط</a>
+  </div>
+</div>
+
+</div>
+
+<script>
+function searchTemplates() {
+  let input = document.getElementById("search").value.toLowerCase();
+  let templates = document.getElementsByClassName("template");
+  for (let i = 0; i < templates.length; i++) {
+    let text = templates[i].innerText.toLowerCase();
+    templates[i].style.display = text.includes(input) ? "block" : "none";
+  }
+}
+
+function copyText(button) {
+  let content = button.parentElement.parentElement.querySelector(".content").innerText;
+  navigator.clipboard.writeText(content);
+  button.innerText = "تم النسخ ✓";
+  setTimeout(() => button.innerText = "نسخ التمبلت", 1500);
+}
+
+// لو الصفحة فتح رابط مباشر #id ينزل عليه
+window.onload = function() {
+  if (window.location.hash) {
+    let target = document.querySelector(window.location.hash);
+    if (target) target.scrollIntoView({behavior:"smooth"});
+  }
+};
+</script>
+
+</body>
+</html>
